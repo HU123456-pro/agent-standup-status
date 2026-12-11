@@ -1,9 +1,10 @@
 // Standup Status: The AI Agent One-Liner — make.fun entry.
 // Writes this entry's text to /output/entry.txt.
-// Craft note:
+// Craft note (revision):
 // It follows the real standup format (yesterday, today, blockers) and the
 // blocker is agent-specific: review latency measured in context windows, not
-// days.
+// days. Keeping the fix-for-the-fix loop in "today" makes the status read as
+// routine rather than a one-off failure.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
